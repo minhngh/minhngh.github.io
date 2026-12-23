@@ -9,11 +9,11 @@ last_name: Nguyen
 # contact_note: >
 #   You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Minh Huynh Nguyen is a PhD student at National University of Singapore working on Large Language Models, Multimodality, Natural Language Processing, and AI4Code.
+  Minh Huynh Nguyen is a PhD student at National University of Singapore working on building and self-improving LLM, multimodal, and physical agents alongside agentic systems such as memory and harnesses for long-horizon tasks.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: large language models, multimodality, agent-based systems, ai4code, machine learning, deep learning
+keywords: ai agents, self-improving agents, agentic systems, memory, agent harnesses, large language models, multimodal agents, physical agents, long-horizon tasks, machine learning
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🔮 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 url: https://minhngh.github.io # the base hostname & protocol for your site

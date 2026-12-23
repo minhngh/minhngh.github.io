@@ -25,6 +25,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi (Xin chào 🇻🇳)! I'm Minh, a second-year PhD student at the National University of Singapore (NUS), advised by [Prof. Bryan Kian Hsiang Low](https://scholar.google.com.tw/citations?user=2P-Q09UAAAAJ). My research focuses on **Large Language Models**, **Multimodality**, **Agent-based systems**, and **AI4Code**.
+Hi (Xin chào 🇻🇳)! I'm Minh, a second-year PhD student at the National University of Singapore (NUS), advised by [Prof. Bryan Kian Hsiang Low](https://scholar.google.com.tw/citations?user=2P-Q09UAAAAJ).
 
-Before that, I earned my bachelor's degree from the [University of Technology, VNU-HCM](https://hcmut.edu.vn/en). I then worked as an AI resident at [FPT Software AI Center](https://www.linkedin.com/company/fpt-software-ai-center/) under the supervision [Dr. Nghi D. Q. Bui](https://bdqnghi.github.io/).
+My research focuses on building and **(self-)improving agents**, from LLM and multimodal to physical agents, in tandem with their supporting **systems** such as memory and agent harnesses. By making models and systems reinforce one another, I aim to help agents perceive, plan, reason, and act effectively and efficiently on **long-horizon tasks** across diverse environments.
+
+Before that, I earned my bachelor's degree from the [University of Technology, VNU-HCM](https://hcmut.edu.vn/en). I then worked as an AI resident at [FPT Software AI Center](https://www.linkedin.com/company/fpt-software-ai-center/) under the supervision of [Dr. Nghi D. Q. Bui](https://bdqnghi.github.io/).
